@@ -5,38 +5,120 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>The Daily Compass | Navigate Life. Make Better Choices.</title>
+<title>Inside the World's Data Centres: The Buildings Powering Our Digital Lives | The Daily Compass</title>
 
-<meta name="description" content="The Daily Compass shares practical guides on technology, personal finance, and wellbeing to help you make better everyday decisions around the world.">
-
-<!-- Google Search Console Verification: Cloudflare -->
-<meta name="google-site-verification" content="niSRmLJpJioyuc1fLSVejvi6iPAMfOR2q-Q2uCCCyGE">
-
-<!-- Google Search Console Verification: GitHub Pages -->
-<meta name="google-site-verification" content="lFwDkpeKa295SKS8rfj2bWEa2eMhIiLLbjTRxKoqGhQ">
+<meta name="description" content="Discover how data centres store information, power websites and apps, and support the digital services people and businesses rely on every day.">
 
 <meta name="theme-color" content="#10243a">
 
-<!-- Social Sharing Metadata -->
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="The Daily Compass">
-<meta property="og:title" content="The Daily Compass | Navigate Life. Make Better Choices.">
-<meta property="og:description" content="Practical, easy-to-understand guides on technology, personal finance, and health and wellbeing for readers around the world.">
-<meta property="og:url" content="https://compass.dailycompass.workers.dev/">
+<meta property="og:title" content="Inside the World's Data Centres: The Buildings Powering Our Digital Lives">
+<meta property="og:description" content="Explore the infrastructure behind cloud computing, websites, digital services and artificial intelligence.">
+<meta property="og:url" content="https://compass.dailycompass.workers.dev/inside-the-worlds-data-centres">
 <meta property="og:image" content="https://compass.dailycompass.workers.dev/compass.svg">
-<meta property="og:image:alt" content="The Daily Compass publication logo">
 
-<!-- Twitter Sharing Metadata -->
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="The Daily Compass | Navigate Life. Make Better Choices.">
-<meta name="twitter:description" content="Practical guides on technology, personal finance, and wellbeing for readers around the world.">
-<meta name="twitter:image" content="https://compass.dailycompass.workers.dev/compass.svg">
+<meta name="twitter:title" content="Inside the World's Data Centres">
+<meta name="twitter:description" content="Discover the buildings and technology powering our digital lives.">
 
-<!-- Favicon -->
+<link rel="canonical" href="https://compass.dailycompass.workers.dev/inside-the-worlds-data-centres">
 <link rel="icon" href="compass.svg" type="image/svg+xml">
-
-<!-- Stylesheet -->
 <link rel="stylesheet" href="styles.css">
+
+<style>
+.article-page {
+max-width: 850px;
+margin: 0 auto;
+padding: 55px 24px 80px;
+}
+
+.article-breadcrumb {
+font-size: 0.9rem;
+margin-bottom: 30px;
+}
+
+.article-breadcrumb a {
+color: inherit;
+text-decoration: none;
+}
+
+.article-category {
+color: #9b7945;
+font-size: 0.85rem;
+font-weight: 700;
+letter-spacing: 0.12em;
+text-transform: uppercase;
+}
+
+.article-page h1 {
+font-size: clamp(2.2rem, 6vw, 3.6rem);
+line-height: 1.12;
+margin: 18px 0;
+color: #10243a;
+}
+
+.article-intro {
+font-size: 1.18rem;
+line-height: 1.8;
+color: #526071;
+margin-bottom: 30px;
+}
+
+.article-meta {
+font-size: 0.9rem;
+color: #697586;
+margin-bottom: 35px;
+}
+
+.article-page h2 {
+font-size: 1.7rem;
+line-height: 1.3;
+color: #10243a;
+margin: 42px 0 15px;
+}
+
+.article-page p,
+.article-page li {
+font-size: 1.04rem;
+line-height: 1.9;
+color: #394656;
+}
+
+.article-page ul {
+padding-left: 24px;
+}
+
+.article-highlight {
+background: #f2f5f8;
+border-left: 4px solid #b18b50;
+padding: 20px 24px;
+margin: 30px 0;
+border-radius: 4px;
+}
+
+.article-highlight p {
+margin: 0;
+}
+
+.article-back {
+display: inline-block;
+margin-top: 35px;
+color: #10243a;
+font-weight: 700;
+text-decoration: none;
+}
+
+.article-back:hover {
+text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+.article-page {
+padding: 35px 20px 60px;
+}
+}
+</style>
 
 </head>
 
@@ -44,7 +126,7 @@
 
 <header class="site-header">
 
-<a class="brand" href="#home" aria-label="The Daily Compass home">
+<a class="brand" href="index.html" aria-label="The Daily Compass home">
 <img src="compass.svg" alt="" width="38" height="38">
 
 <span>
@@ -56,233 +138,209 @@
 <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
 
 <nav class="nav">
-<a href="#technology">Technology</a>
-<a href="#finance">Personal Finance</a>
-<a href="#wellbeing">Wellbeing</a>
-<a href="#about">About</a>
+<a href="index.html#technology">Technology</a>
+<a href="index.html#finance">Personal Finance</a>
+<a href="index.html#wellbeing">Wellbeing</a>
+<a href="index.html#about">About</a>
 </nav>
 
 </header>
 
-<main id="home">
+<main>
 
-<!-- HERO SECTION -->
+<article class="article-page">
 
-<section class="hero">
-
-<div class="hero-copy">
-
-<p class="eyebrow">A clearer way forward</p>
-
-<h1>Good information.<br><em>Better everyday choices.</em></h1>
-
-<p class="hero-text">
-Practical, easy-to-understand guides for navigating technology,
-managing money, and looking after your wellbeing — wherever you
-are in the world.
-</p>
-
-<a class="button" href="#explore">
-Explore the topics <span aria-hidden="true">→</span>
-</a>
-
+<div class="article-breadcrumb">
+<a href="index.html">Home</a> /
+<a href="index.html#technology">Technology</a> /
+Inside the World's Data Centres
 </div>
 
-<div class="hero-art" aria-hidden="true">
-<div class="sun"></div>
-<div class="orbit orbit-one"></div>
-<div class="orbit orbit-two"></div>
-<div class="compass-mark">✦</div>
-<span class="art-label label-top">Learn with confidence</span>
-<span class="art-label label-bottom">Move with purpose</span>
-</div>
+<p class="article-category">Technology</p>
 
-</section>
+<h1>Inside the World's Data Centres: The Buildings Powering Our Digital Lives</h1>
 
-<!-- INTRODUCTION -->
-
-<section class="intro section" id="explore">
-
-<p class="eyebrow">Find your direction</p>
-
-<h2>Knowledge for real life.</h2>
-
-<p class="section-lead">
-The world changes quickly. We make useful information easier to
-understand, so you can make informed decisions one step at a time.
+<p class="article-intro">
+Every time you send a message, stream a film, save a photograph online or use an artificial intelligence tool, information travels through a network of powerful computers. Much of the infrastructure making these activities possible is housed inside data centres.
 </p>
 
-</section>
-
-<!-- TOPIC CARDS -->
-
-<section class="topics section">
-
-<!-- TECHNOLOGY -->
-
-<article class="topic-card tech" id="technology">
-
-<div class="topic-icon" aria-hidden="true">⌘</div>
-
-<p class="eyebrow">01 / Technology</p>
-
-<h3>Make technology work for you.</h3>
+<p class="article-meta">The Daily Compass · Technology</p>
 
 <p>
-Understand useful digital tools, AI, online safety, and the
-everyday tech that helps life run more smoothly.
+The digital world can feel almost invisible. Files appear on our phones, websites load in seconds and online services remain available around the clock. Yet behind these everyday experiences are physical buildings filled with servers, networking equipment, storage systems and complex cooling infrastructure.
 </p>
 
-<a class="coming" href="the-hidden-internet-beneath-the-ocean">
-Read our latest Technology guide: The Hidden Internet Beneath the Ocean →
-</a>
+<p>
+These facilities are known as data centres. They form an important part of the modern digital economy, supporting individuals, businesses, governments and organisations across the world.
+</p>
 
-<a class="coming" href="deepfakes-ai-scams-how-to-recognise-fakes.html">
-Read our guide: Deepfakes and AI Scams →
-</a>
+<h2>What exactly is a data centre?</h2>
 
-<a class="coming" href="rise-of-humanoid-robots-everyday-life.html">
-Explore: The Rise of Humanoid Robots →
-</a>
+<p>
+A data centre is a specialised facility designed to house computer systems and related equipment. Its main purpose is to store, process, manage and distribute digital information.
+</p>
 
-<a class="coming" href="rise-of-ai-agents-future-of-work.html">
-Explore: The Rise of AI Agents →
-</a>
+<p>
+Think of it as a highly organised home for the technology that keeps many online services running. Instead of keeping all computing equipment in an ordinary office, organisations can use dedicated facilities designed for reliability, security and continuous operation.
+</p>
 
-<a class="coming" href="passkeys-explained.html">
-Understand Passkeys →
-</a>
+<p>
+Some data centres are operated by individual companies for their own needs. Others are large facilities that provide computing and storage services to thousands of customers.
+</p>
 
-<a class="coming" href="technology-smartphone-privacy.html">
-Read our smartphone privacy guide →
-</a>
+<h2>What happens inside a data centre?</h2>
+
+<p>
+Although data centres can differ in size and design, many contain several important systems working together.
+</p>
+
+<ul>
+<li><strong>Servers:</strong> Powerful computers that process requests, run applications and deliver information to users.</li>
+<li><strong>Storage systems:</strong> Equipment that holds files, databases, photographs, videos and other digital information.</li>
+<li><strong>Networking equipment:</strong> Routers, switches and other devices that help information move between computers and across networks.</li>
+<li><strong>Cooling systems:</strong> Equipment that removes heat produced by computers and helps keep them operating within safe temperature limits.</li>
+<li><strong>Power infrastructure:</strong> Electrical systems, backup generators and uninterruptible power supplies that help maintain operations during interruptions.</li>
+<li><strong>Security systems:</strong> Physical access controls, surveillance and other measures designed to protect the facility and its equipment.</li>
+</ul>
+
+<h2>How do data centres power everyday digital services?</h2>
+
+<p>
+Many services people use daily depend on remote computing infrastructure. When you open an application, search for information or watch a video, your device may communicate with computers located in a data centre.
+</p>
+
+<p>
+For example, when you store photographs in a cloud service, copies of your files may be held on remote storage systems rather than only on your phone. When you revisit those photographs, the service retrieves the information and sends it back through the internet.
+</p>
+
+<p>
+Online shopping platforms, banking applications, social networks, business software and streaming services also rely on data centres or related cloud infrastructure.
+</p>
+
+<div class="article-highlight">
+<p>
+<strong>In simple terms:</strong> Your phone or computer provides the screen you interact with, while remote computers can handle much of the storage and processing happening behind the scenes.
+</p>
+</div>
+
+<h2>The connection between data centres and cloud computing</h2>
+
+<p>
+Cloud computing allows people and organisations to use computing resources over the internet instead of owning and maintaining all the necessary hardware themselves.
+</p>
+
+<p>
+For example, a small business may use cloud-based accounting software without purchasing its own servers. A company may store documents online, collaborate with employees in different countries and access computing power when needed.
+</p>
+
+<p>
+The cloud is not a mysterious place somewhere in the internet. It relies on physical infrastructure, including servers and storage systems housed in data centres.
+</p>
+
+<h2>Why artificial intelligence is increasing demand</h2>
+
+<p>
+Artificial intelligence is adding another important dimension to data centre operations.
+</p>
+
+<p>
+Many AI systems require substantial computing power to train models, process information and respond to user requests. Some tasks use specialised processors designed to handle large numbers of calculations efficiently.
+</p>
+
+<p>
+As organisations introduce AI into products, services and workplace systems, demand for suitable computing infrastructure is growing.
+</p>
+
+<p>
+This does not mean every data centre is designed for AI. However, facilities supporting advanced computing workloads may require different equipment, greater electrical capacity and more sophisticated cooling arrangements.
+</p>
+
+<h2>The environmental challenges</h2>
+
+<p>
+Data centres provide valuable services, but operating them also creates environmental challenges.
+</p>
+
+<p>
+Their computers and cooling equipment consume electricity. The amount varies depending on the facility's size, workload, design and efficiency.
+</p>
+
+<p>
+Some facilities also use water in cooling systems, although the amount and method of water use differ considerably. In regions experiencing water shortages, this can become an important issue for local communities and planners.
+</p>
+
+<p>
+There is also the environmental cost of manufacturing, transporting and eventually replacing servers, batteries and other electronic equipment.
+</p>
+
+<p>
+To reduce these impacts, operators are exploring more efficient cooling technologies, improved hardware, renewable electricity and better ways to reuse equipment and manage electronic waste.
+</p>
+
+<h2>Why data centres matter to Africa's digital future</h2>
+
+<p>
+Data centres are increasingly relevant to Africa's growing digital economy.
+</p>
+
+<p>
+As more people and businesses use online banking, digital marketplaces, educational platforms and cloud services, reliable computing infrastructure becomes increasingly important.
+</p>
+
+<p>
+Locally available data centre capacity can help organisations access digital services and support the development of technology businesses. It can also contribute to the wider infrastructure needed for financial technology, telecommunications and digital public services.
+</p>
+
+<p>
+However, investment in these facilities must be supported by dependable electricity, connectivity, technical skills, effective regulation and responsible environmental planning.
+</p>
+
+<h2>What this means for ordinary internet users</h2>
+
+<p>
+You do not need to understand server architecture to benefit from knowing how data centres work. Their role helps explain several aspects of everyday digital life.
+</p>
+
+<ul>
+<li><strong>Online services need physical infrastructure:</strong> Websites and applications depend on computers, networks and electricity.</li>
+<li><strong>Cloud storage is not the same as local storage:</strong> Your information may be held on remote systems operated by a service provider.</li>
+<li><strong>Reliability requires preparation:</strong> Backup power, security and system redundancy help services remain available.</li>
+<li><strong>Digital growth has real-world costs:</strong> Electricity use, cooling and equipment manufacturing all matter.</li>
+</ul>
+
+<p>
+Understanding this infrastructure also encourages more informed decisions about the digital services we use and the organisations we trust with our information.
+</p>
+
+<h2>The infrastructure behind an increasingly connected world</h2>
+
+<p>
+Data centres are among the essential foundations of modern digital life. They support communication, commerce, entertainment, business operations and emerging technologies.
+</p>
+
+<p>
+Although most people will never enter one, these facilities help make many familiar online experiences possible.
+</p>
+
+<p>
+As digital services and artificial intelligence continue to develop, data centres will remain an important part of conversations about technology, economic opportunity, energy use and the future of the internet.
+</p>
+
+<div class="article-highlight">
+<p>
+<strong>The takeaway:</strong> The digital world may appear invisible, but it depends on real buildings, physical equipment and people working behind the scenes to keep information moving.
+</p>
+</div>
+
+<a class="article-back" href="index.html#technology">← Back to Technology guides</a>
 
 </article>
-
-<!-- PERSONAL FINANCE -->
-
-<article class="topic-card money" id="finance">
-
-<div class="topic-icon" aria-hidden="true">↗</div>
-
-<p class="eyebrow">02 / Personal Finance</p>
-
-<h3>Build healthier money habits.</h3>
-
-<p>
-Explore budgeting, saving, spending decisions, wealth building,
-and financial concepts — explained in plain language.
-</p>
-
-<a class="coming" href="simple-monthly-budget.html">
-Read our first Personal Finance guide →
-</a>
-
-<a class="coming" href="checks-before-sending-money-online.html">
-Learn what to check before sending money online →
-</a>
-
-<a class="coming" href="the-wealth-gap-high-income-financial-freedom.html">
-Read our guide: The High-Income Trap →
-</a>
-
-<a class="coming" href="building-wealth-beyond-your-salary-assets-equity-income.html">
-Read our latest Personal Finance guide: Building Wealth Beyond Your Salary →
-</a>
-
-</article>
-
-<!-- HEALTH AND WELLBEING -->
-
-<article class="topic-card wellness" id="wellbeing">
-
-<div class="topic-icon" aria-hidden="true">✳</div>
-
-<p class="eyebrow">03 / Health &amp; Wellbeing</p>
-
-<h3>Take care of your everyday wellbeing.</h3>
-
-<p>
-Find approachable ideas about sleep, routines, stress management,
-and building sustainable healthy habits.
-</p>
-
-<a class="coming" href="seven-habits-better-sleep.html">
-Read our first Health &amp; Wellbeing guide →
-</a>
-
-<a class="coming" href="beginner-strength-training-exercises-at-home.html">
-Explore beginner strength training at home →
-</a>
-
-</article>
-
-</section>
-
-<!-- OUR APPROACH -->
-
-<section class="quote-band">
-
-<p class="eyebrow">Our approach</p>
-
-<h2>Clear, useful, and made for everyday life.</h2>
-
-<p>
-No unnecessary jargon. No pressure to know it all. Just practical
-information to help you take your next step.
-</p>
-
-</section>
-
-<!-- ABOUT -->
-
-<section class="about section" id="about">
-
-<div>
-
-<p class="eyebrow">About The Daily Compass</p>
-
-<h2>A little more clarity goes a long way.</h2>
-
-</div>
-
-<p>
-The Daily Compass is an independent digital publication exploring
-three parts of modern life: technology, personal finance, and
-health and wellbeing. Our aim is to make complex topics approachable
-and useful for an international audience. We value clarity,
-responsible research, and advice that respects the fact that
-every reader's circumstances are different.
-</p>
-
-</section>
-
-<!-- CONTACT STRIP -->
-
-<section class="contact-strip" id="contact">
-
-<div>
-
-<p class="eyebrow">Stay curious</p>
-
-<h2>Come back for practical guides and fresh ideas.</h2>
-
-</div>
-
-<p>
-Explore our latest articles and return for more useful information.
-The Daily Compass is growing, one helpful guide at a time.
-</p>
-
-</section>
 
 </main>
 
-<!-- FOOTER -->
-
 <footer class="footer">
 
-<a class="brand footer-brand" href="#home">
+<a class="brand footer-brand" href="index.html">
 
 <img src="compass.svg" alt="" width="32" height="32">
 
@@ -317,3 +375,4 @@ is not a substitute for professional medical or financial advice.
 
 </body>
 </html>
+
